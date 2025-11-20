@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="./app.js"></script>
+    <script src="./cart.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="./index.html"><i>Essentielle</i></a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span id="togglerIcon" class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./shop.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact" id="open-contact-btn"
+                >Contact</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./cart.html"
+                ><img src="./images/cart.png" alt="Shopping Cart" width="24" />
+                <span class="cart-count badge bg-danger ms-1">0</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="content fade-left">
+      <div class="content_video">
+        <img
+          style="width: 100%; padding-left: 3rem; padding-top: 3rem"
+          src="./images/mod2.jpg"
+          alt=""
+        />
+      </div>
+      <div class="content_text">
+        <h1>Refresh Your Routine</h1>
+        <div class="text">
+          <div class="p_tag"><p>Caring and loving your skin made easy</p></div>
+          <div class="h_tag">
+            <h1>- With <i>Essentielle</i></h1>
+          </div>
+
+          <div class="p-content">
+            <p>
+              Experience a natural skincare that hydrates, and protects.Discover
+              your perfect Routine
+            </p>
+            <a href="./shop.html"> <button>SHOP NOW</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-content fade-right">
+      <div class="sub-images">
+        <img width="20%" ; src="./images/prod (1).jpeg" alt="" />
+
+        <img width="25%" ; src="./images/mod3.jpg" alt="" />
+      </div>
+
+      <div class="sub-text">
+        <h3>Nature's Touch</h3>
+        <p>
+          At Essentielle, we believe beauty begins with confidence, and
+          confidence begins with healthy skin. Our mission is simple: to bring
+          you carefully curated skincare and beauty essentials that highlight
+          your natural glow.
+        </p>
+
+        <a href="./about.html"><button>LEARN MORE ABOUT US</button></a>
+      </div>
+    </div>
+
+    <section class="shop fade-left">
+      <h2 class="shop-title mb-4" style="font-size: 1.5rem">
+        Deals of The Day
+      </h2>
+
+      <div id="dealsCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="d-flex justify-content-center gap-4 flex-wrap">
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/shop.jpeg"
+                    class="d-block w-100"
+                    alt="Gentle Foaming Cleanser"
+                  />
+                </div>
+                <h3>Gentle Foaming Cleanser</h3>
+                <p class="desc">Mild daily cleanser with green tea extract.</p>
+                <span>$12</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/shop (3).jpeg"
+                    alt="Collagen Cream Cleanser"
+                  />
+                </div>
+                <h3>Collagen Cream Cleanser</h3>
+                <p class="desc">Anti-aging cleanser for smoother skin.</p>
+                <span>$22</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/batch (4).jpeg"
+                    alt="Tea Tree Acne Cleanser"
+                  />
+                </div>
+                <h3>Tea Tree Acne Cleanser</h3>
+                <p class="desc">Controls breakouts & soothes irritation.</p>
+                <span>$18</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/shop (4).jpeg"
+                    class="d-block w-100"
+                    alt="Hydrating Micellar Water"
+                  />
+                </div>
+                <h3>Hydrating Micellar Water</h3>
+                <p class="desc">Removes makeup & impurities, alcohol-free.</p>
+                <span>$11</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="d-flex justify-content-center gap-4 flex-wrap">
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/char.jpeg"
+                    class="d-block w-100"
+                    alt="Charcoal Detox Cleanser"
+                  />
+                </div>
+                <h3>Charcoal Detox Cleanser</h3>
+                <p class="desc">Deep pore cleansing with activated charcoal.</p>
+                <span>$18</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/shop (2).jpeg"
+                    alt="Brightening Rice Cleanser"
+                  />
+                </div>
+                <h3>Brightening Rice Cleanser</h3>
+                <p class="desc">Gently exfoliates and brightens dull skin.</p>
+                <span>$20</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/skincare (10).jpeg"
+                    alt="Oil Control Face Wash"
+                  />
+                </div>
+                <h3>Oil Control Face Wash</h3>
+                <p class="desc">Balances oily skin and reduces shine.</p>
+                <span>$19</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+
+              <div class="product-card text-center">
+                <div class="img-wrap">
+                  <img
+                    src="./images/shop (1).jpeg"
+                    class="d-block w-100"
+                    alt="Aloe Vera Gel Cleanser"
+                  />
+                </div>
+                <h3>Aloe Vera Gel Cleanser</h3>
+                <p class="desc">Soothing cleanser for sensitive skin.</p>
+                <span>$12</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#dealsCarousel"
+          data-bs-slide="prev"
+        >
+          <span
+            class="carousel-control-prev-icon bg-dark rounded-circle p-3"
+            aria-hidden="true"
+          ></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#dealsCarousel"
+          data-bs-slide="next"
+        >
+          <span
+            class="carousel-control-next-icon bg-dark rounded-circle p-3"
+            aria-hidden="true"
+          ></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- <div class="update fade-right">
+        <h1>Stay Updated</h1>
+        <p>Get the latest updates,skincare tips and exclusive offers<br> directly from <i>Essentielle</i></p>
+       <a href="#contact">
+        <button>SEE MORE</button><
+    </div>
+ -->
+
+    <div id="blog">
+      <h3 style="justify-content: center; text-align: center">Blogs</h3>
+
+      <div id="carouselExample" class="carousel slide">
+        <div class="container my-4">
+          <h2 class="mb-3"></h2>
+          <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#cardCarousel"
+                data-bs-slide="prev"
+              >
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#cardCarousel"
+                data-bs-slide="next"
+              >
+                <span class="carousel-control-next-icon"></span>
+              </button>
+
+              <div class="carousel-item active">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/blog (1).jpeg"
+                        class="card-img-top"
+                        alt="Clay"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">The Power of Clay</h5>
+                        <p class="card-text">Benefits of clay-based skincare</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/blog (2).jpeg"
+                        class="card-img-top"
+                        alt="Oil"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Oil-Based Skincare</h5>
+                        <p class="card-text">
+                          Oil-based skincare is your best friend
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/skincare (11).jpeg"
+                        class="card-img-top"
+                        alt="Dangers"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Hidden Dangers</h5>
+                        <p class="card-text">
+                          Skincare without a medical check
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/prod (1).jpeg"
+                        class="card-img-top"
+                        alt="Moisturizer"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Moisturizer Tips</h5>
+                        <p class="card-text">
+                          How to hydrate your skin properly
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/h.jpeg"
+                        class="card-img-top"
+                        alt="Sunscreen"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Sunscreen Facts</h5>
+                        <p class="card-text">
+                          Why sunscreen is your best friend
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <div class="card">
+                      <img
+                        src="./images/f.jpeg"
+                        class="card-img-top"
+                        alt="Serum"
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title">Serum Benefits</h5>
+                        <p class="card-text">
+                          Choosing the right serum for your skin
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#cardCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#cardCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="background">
+      <div>
+        <p class="right-text">
+          Thank you for Choosing <i>Essentielle</i>- where<br />
+          beauty knows no bounds, and you are <br />the true masterpiece!<br />
+        </p>
+      </div>
+    </div>
+
+    <div class="footing" style="background: #e8f5f0">
+      <div class="footer fade-in">
+        <div class="foot-one">
+          <p>
+            Discover the benefit of natural skincare<br />
+            and make it a part of your daily routine
+          </p>
+          <a href="./shop.html"> <button>TRY OUR PRODUCTS</button></a>
+        </div>
+        <div class="product">
+          <ul>
+            <li class="head">
+              <a
+                href="./shop.html"
+                style="text-decoration: none; color: black"
+                ;
+                >Products</a
+              >
+            </li>
+            <li>Highlights</li>
+            <li>All Ingredients</li>
+            <li>Offer</li>
+          </ul>
+        </div>
+        <div class="about">
+          <ul>
+            <li class="head">
+              <a
+                href="./about.html"
+                style="text-decoration: none; color: black"
+                ;
+                >About</a
+              >
+            </li>
+            <li>Ingredients</li>
+            <li>Teams/Lab</li>
+          </ul>
+        </div>
+        <div class="news">
+          <ul>
+            <li class="head">Blogs</li>
+            <li>Articles</li>
+            <li>Tips</li>
+            <li>Journal</li>
+          </ul>
+        </div>
+        <div class="call">
+          <ul>
+            <li class="head">Contact</li>
+            <li>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                style="text-decoration: none; color: black"
+                ><span
+                  ><img
+                    src="./images/icon-instagram.svg"
+                    style="margin-right: 8px; vertical-align: middle"
+                    ; /></span
+                >Instagram</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.facebook.com"
+                target="_blank"
+                style="text-decoration: none; color: black"
+                ><span
+                  ><img
+                    src="./images/icon-facebook.svg"
+                    style="margin-right: 8px; vertical-align: middle"
+                    ; /></span
+                >Facebook</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.twitter.com"
+                target="_blank"
+                style="text-decoration: none; color: black; margin-right: 1rem"
+                ><span
+                  ><img
+                    src="./images/icon-twitter.svg"
+                    style="margin-right: 8px; vertical-align: middle"
+                    ; /></span
+                >Twitter</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="popup">
+        <div class="popup-content">
+          <h2>Glow Begins Within</h2>
+          <p>
+            Join our inner circle and get exclusive skincare tips, product
+            launches, <br />and self-care secrets  made to help your skin truly
+            bloom.
+          </p>
+          <input
+            type="email"
+            placeholder="Your email for timeless radiance"
+            required
+          />
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="contact-overlay" class="contact-overlay">
+      <div class="contact-card">
+        <button id="close-contact-btn" class="close-btn">&times;</button>
+
+        <div class="row">
+          <div class="col-md-7 col-sm-6 contact-form-section">
+            <h3 class="mb-4">Share Your Ideas & Feedback</h3>
+            <form id="contact-form">
+              <div class="mb-3">
+                <label for="contact-name" class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="contact-name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="contact-email" class="form-label"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="contact-email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="contact-message" class="form-label"
+                  >Your Message/Idea</label
+                >
+                <textarea
+                  class="form-control"
+                  id="contact-message"
+                  rows="4"
+                  required
+                  placeholder="Tell us what you think or how we can improve..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn submit-btn w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <div class="col-md-5 col-sm-6 contact-info-section">
+            <h3 class="mb-4">Connect With Us</h3>
+
+            <p class="company-name">
+              Essentielle Team
+              <br /><small>We aim for excellence in natural skincare.</small>
+            </p>
+
+            <hr class="my-3" />
+
+            <div class="social-links">
+              <h5>Our Platforms</h5>
+              <ul class="list-unstyled">
+                <li>
+                  <a href="mailto:support@essentielle.com">
+                    <span
+                      ><img
+                        src="./images/icons8-email-24 (1).png"
+                        alt="Email"
+                        class="social-icon"
+                    /></span>
+                    support@essentielle.com
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com" target="_blank">
+                    <span
+                      ><img
+                        src="./images/icon-instagram.svg"
+                        alt="Instagram"
+                        class="social-icon"
+                    /></span>
+                    Instagram
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com" target="_blank">
+                    <span
+                      ><img
+                        src="./images/icon-facebook.svg"
+                        alt="Facebook"
+                        class="social-icon"
+                    /></span>
+                    Facebook
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.twitter.com/yourhandle" target="_blank">
+                    <span
+                      ><img
+                        src="./images/icon-twitter.svg"
+                        alt="Twitter"
+                        class="social-icon"
+                    /></span>
+                    Twitter / X
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <hr class="my-3" />
+
+            <div class="address-info">
+              <p class="mb-1">Lagos, Nigeria</p>
+              <p class="small text-muted">Available M-F, 9am - 5pm WAT</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/bootstrap.min.js"></script>
+
+    <script>
+      const togglerIcon = document.getElementById("togglerIcon");
+      const navbarCollapse = document.getElementById("navbarNav");
+
+      const closeIconSVG = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 16 16" fill="currentColor" class="bi bi-x">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+        </svg>`;
+
+      navbarCollapse.addEventListener("show.bs.collapse", function () {
+        togglerIcon.classList.remove("navbar-toggler-icon");
+        togglerIcon.innerHTML = closeIconSVG;
+      });
+
+      navbarCollapse.addEventListener("hide.bs.collapse", function () {
+        togglerIcon.classList.add("navbar-toggler-icon");
+        togglerIcon.innerHTML = "";
+      });
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const openBtn = document.getElementById("open-contact-btn");
+        const closeBtn = document.getElementById("close-contact-btn");
+        const overlay = document.getElementById("contact-overlay");
+        const body = document.body;
+
+        if (openBtn && closeBtn && overlay) {
+          const openModal = (e) => {
+            e.preventDefault();
+            overlay.style.display = "flex";
+            overlay.classList.add("active");
+            body.style.overflow = "hidden";
+          };
+
+          const closeModal = () => {
+            overlay.classList.remove("active");
+
+            setTimeout(() => {
+              overlay.style.display = "none";
+            }, 300);
+
+            body.style.overflow = "auto";
+          };
+
+          openBtn.addEventListener("click", openModal);
+          closeBtn.addEventListener("click", closeModal);
+
+          overlay.addEventListener("click", (e) => {
+            if (e.target === overlay) {
+              closeModal();
+            }
+          });
+
+          const contactForm = document.getElementById("contact-form");
+          if (contactForm) {
+            contactForm.addEventListener("submit", (e) => {
+              e.preventDefault();
+
+              alert("Thank you for your message! We'll be in touch soon.");
+              contactForm.reset();
+              closeModal();
+            });
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
+ 

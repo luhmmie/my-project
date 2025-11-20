@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essentielle | Shop</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./shopstyle.css">
+    <a href="./about.html"></a>
+    <a href="./index.html"></a>
+    <a href="./cart.html"></a>
+    <link rel="stylesheet" href="./cartstyle.css">
+    <script defer src="./cart.js"></script>
+    <script defer src="./app.js"></script>
+</head>
+<body>
+    
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      
+      <a class="navbar-brand" href="./index.html"><i>Essentielle</i></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span id="togglerIcon" class="navbar-toggler-icon"></span>
+      </button>
+
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+           <li class="nav-item"><a class="nav-link" href="#contact" id="open-contact-btn">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="./cart.html"><img src="./images/cart.png" alt="Shopping Cart" width="24"> <span class="cart-count badge bg-danger ms-1">0</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+       <div class="background fade-in">
+  <div class="overlay">
+    <h3 class="right-text">one of EVERYTHING really GOOD</h3>
+
+    <button>SHOP NOW</button>
+    
+  </div>
+</div>
+
+    
+
+<section class="shop container my-5">
+  <h2 class="shop-title text-center mb-4 fade-left"></h2>
+
+  
+  <ul class="nav nav-pills justify-content-center mb-4" id="shopTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="featured-tab" data-bs-toggle="pill" data-bs-target="#featured" type="button" role="tab">Fragrance
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="skin-tab" data-bs-toggle="pill" data-bs-target="#skin" type="button" role="tab">Skin</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="lip-tab" data-bs-toggle="pill" data-bs-target="#lip" type="button" role="tab">Lip + Cheek</button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="all-tab" data-bs-toggle="pill" data-bs-target="#all" type="button" role="tab">Shop All</button>
+    </li>
+  </ul>
+
+  
+  <div class="tab-content" id="shopTabsContent">
+
+    <!-- FEATURED BUTTON -->
+    <div class="tab-pane fade show active" id="featured" role="tabpanel">
+  <div class="shop-grid">
+
+    <!-- 1 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (6).jpeg" alt="Midnight Ember Perfume"></div>
+      <h3>Midnight Ember</h3>
+      <p class="desc">An intoxicating blend of amber and smoky oud that wraps you in a warm, velvety trail of midnight mystery.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (4).jpeg" alt="Ocean Veil Perfume"></div>
+      <h3>Ocean Veil</h3>
+      <p class="desc">A deep and mysterious scent with notes of sandalwood, patchouli, and sea salt — crafted for the confident soul.</p>
+      <span class="price">$15</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (5).jpeg" alt="Aurora Mist Perfume"></div>
+      <h3>Aurora Mist</h3>
+      <p class="desc">Soft and radiant — lavender, pear blossom, and musk weave together for an ethereal scent that brightens any mood.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (10).jpeg" alt="Fresh Surge Deodorant"></div>
+      <h3>Fresh Surge</h3>
+      <p class="desc">Invigorate your senses with crisp citrus and cooling mint — long-lasting freshness in every breath.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (1).jpeg" alt="Arctic Chill Deodorant"></div>
+      <h3>Arctic Chill</h3>
+      <p class="desc">An icy rush of eucalyptus and spearmint — stay confident and refreshed through the hottest days.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (15).jpeg" alt="Wild Rush Perfume"></div>
+      <h3>Wild Rush</h3>
+      <p class="desc">Vibrant and daring — a spicy mix of cedarwood, bergamot, and black pepper for a fearless edge.</p>
+      <span class="price">$21</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 7 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (16).jpeg" alt="Pure Essence Perfume"></div>
+      <h3>Pure Essence</h3>
+      <p class="desc">A bright awakening of lemon zest and green tea — light, refreshing, and endlessly uplifting.</p>
+      <span class="price">$28</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 8 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (18).jpeg" alt="Crystal Bloom Perfume"></div>
+      <h3>Crystal Bloom</h3>
+      <p class="desc">Romantic and graceful — peony, jasmine, and white lily blend seamlessly for an effortlessly feminine aroma.</p>
+      <span class="price">$23</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 9 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (13).jpeg" alt="Noir Enchanté Perfume"></div>
+      <h3>Noir Enchanté</h3>
+      <p class="desc">Seductively bold — black currant, cedarwood, and tonka bean create a fragrance that’s magnetic and unforgettable.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+  
+
+    <!-- 10 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (2).jpeg" alt="Green Tea Toner"></div>
+      <h3>Green Tea Toner</h3>
+      <p class="desc">Reduces redness and protects against pollution.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+     -->
+
+    <!-- 11 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (1).jpeg" alt="Witch Hazel Pore Toner"></div>
+      <h3>Witch Hazel Pore Toner</h3>
+      <p class="desc">Tightens pores and controls excess oil.</p>
+      <span class="price">$19</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> -->
+
+    <!-- 12 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (9).jpeg" alt="Hydrating Essence Toner"></div>
+      <h3>Hydrating Essence Toner</h3>
+      <p class="desc">Boosts hydration before serum application.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+     -->
+<!-- 13 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/f.jpeg" alt="AHA Exfoliating Toner"></div>
+      <h3>AHA Exfoliating Toner</h3>
+      <p class="desc">Gently exfoliates for smoother skin texture.</p>
+      <span class="price">$25</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> -->
+
+    <!-- 14 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (3).jpeg" alt="Niacinamide Balancing Toner"></div>
+      <h3>Niacinamide Balancing Toner</h3>
+      <p class="desc">Minimizes pores and evens skin tone.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> -->
+
+    <!-- 15 -->
+    <!-- <div class="product-card">
+      <div class="img-wrap"><img src="./images/d.jpeg" alt="Hyaluronic Acid Serum"></div>
+      <h3>Hyaluronic Acid Serum</h3>
+      <p class="desc">Locks in moisture for plump, healthy skin.</p>
+      <span class="price">$25</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    -->
+      </div>
+    </div>
+
+    <!-- SKIN -->
+    <div class="tab-pane fade" id="skin" role="tabpanel">
+      <div class="shop-grid">
+       <!-- 13 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/ff (10).jpeg" alt="Silk Touch Body Wash"></div>
+      <h3>Silk Touch Body Wash</h3>
+      <p class="desc">Gently exfoliates for smoother skin texture.</p>
+      <span class="price">$25</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 14 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (3).jpeg" alt="Niacinamide Balancing Toner"></div>
+      <h3>Niacinamide Balancing Toner</h3>
+      <p class="desc">Minimizes pores and evens skin tone.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/imgs (1).jpeg" alt="Deep Nourish Hand & Body Cream"></div>
+      <h3>Deep Nourish Hand & Body Cream</h3>
+      <p class="desc">Minimizes pores and evens skin tone.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/shop (2).jpeg" alt="Hydrating Face Cream"></div>
+      <h3>Hydrating Face Cream</h3>
+      <p class="desc">Minimizes pores and evens skin tone.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+    
+
+    <!-- 15 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/d.jpeg" alt="Hyaluronic Acid Serum"></div>
+      <h3>Hyaluronic Acid Serum</h3>
+      <p class="desc">Locks in moisture for plump, healthy skin.</p>
+      <span class="price">$25</span>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <!-- 16 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/b.jpeg" alt="Vitamin C Brightening Serum"></div>
+      <h3>Vitamin C Brightening Serum</h3>
+      <p class="desc">Fades dark spots and brightens dull skin.</p>
+      <span class="price">$30</span>
+      <button class="btn  add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (8).jpeg" alt="Retinol Night Serum"></div>
+      <h3>Retinol Night Serum</h3>
+      <p class="desc">Anti-aging formula to smooth fine lines.</p>
+      <span class="price">$35</span>
+      <button class="btn  add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/serum (4).jpeg" alt="Niacinamide + Zinc Serum"></div>
+      <h3>Niacinamide + Zinc Serum</h3>
+      <p class="desc">Balances oil and reduces blemishes.</p>
+      <span class="price">$28</span>
+      <button class="btn  add-to-cart">Add to Cart</button>
+    </div>
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/serum (2).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn  add-to-cart">Add to Cart</button>
+    </div> 
+
+      </div>
+    </div>
+
+    <!-- LIP + CHEEK -->
+    <div class="tab-pane fade" id="lip" role="tabpanel">
+  <div class="shop-grid">
+
+    <!-- 1 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (1).jpeg" alt="Petal Dew Cream Blush"></div>
+      <h3>Petal Dew Cream Blush</h3>
+      <p class="desc">Blendable and radiant, this cream blush melts into your skin, giving a dewy, natural glow that lasts all day.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (2).jpeg" alt="Velvet Kiss Lip Tint"></div>
+      <h3>Velvet Kiss Lip Tint</h3>
+      <p class="desc">A lightweight tint that hydrates your lips while delivering a soft, buildable pop of color for everyday wear.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (3).jpeg" alt="Bloom Flush Powder Blush"></div>
+      <h3>Bloom Flush Powder Blush</h3>
+      <p class="desc">A silky, buildable powder blush that enhances your cheeks with a natural, sun-kissed warmth for every skin tone.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (4).jpeg" alt="Luxe Glow Lip Balm"></div>
+      <h3>Luxe Glow Lip Balm</h3>
+      <p class="desc">Infused with natural oils, this nourishing balm leaves your lips soft, glossy, and delicately tinted.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (5).jpeg" alt="Rosy Veil Lip & Cheek Stain"></div>
+      <h3>Rosy Veil Lip & Cheek Stain</h3>
+      <p class="desc">A dual-purpose tint that adds a natural rosy hue to both lips and cheeks — perfect for an effortless, fresh look.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (6).jpeg" alt="Silk Shine Gloss"></div>
+      <h3>Silk Shine Gloss</h3>
+      <p class="desc">Ultra-glossy and smooth, this lip gloss enhances your lips with shine while keeping them hydrated and plump.</p>
+      <span class="price">$21</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+ <!-- 1 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (11).jpeg" alt="HydraGlow Eye Mask"></div>
+      <h3>HydraGlow Eye Mask</h3>
+      <p class="desc">Deeply hydrates and refreshes tired eyes with hyaluronic acid and aloe vera for an instant cooling effect.</p>
+      <span class="price">$28</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (7).jpeg" alt="Gold Radiance lip Patches"></div>
+      <h3>Gold Radiance lip Patches</h3>
+      <p class="desc">Infused with 24K gold and collagen, these luxurious patches brighten the lips.</p>
+      <span class="price">$32</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (9).jpeg" alt="Cucumber Soothing Pads"></div>
+      <h3>Cucumber Soothing Pads</h3>
+      <p class="desc">Cooling and calming, these pads gently de-puff and refresh the delicate skin around your eyes.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+   
+
+    
+
+  </div>
+</div>
+
+    <!-- SHOP ALL -->
+    <div class="tab-pane fade" id="all" role="tabpanel">
+      <div class="shop-grid">
+        <!-- Combine everything here -->
+        <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (1).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (2).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (3).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (4).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (5).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/lipsn (6).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> <!--starting-->
+
+      <!-- 2 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/shop (4).jpeg" alt="Hydrating Micellar Water"></div>
+      <h3>Hydrating Micellar Water</h3>
+      <p class="desc">Removes makeup & impurities, alcohol-free.</p>
+      <span class="price">$15</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/char.jpeg" alt="Charcoal Detox Cleanser"></div>
+      <h3>Charcoal Detox Cleanser</h3>
+      <p class="desc">Deep pore cleansing with activated charcoal.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/shop (1).jpeg" alt="Aloe Vera Gel Cleanser"></div>
+      <h3>Aloe Vera Gel Cleanser</h3>
+      <p class="desc">Soothing cleanser for sensitive skin.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/shop (2).jpeg" alt="Brightening Rice Cleanser"></div>
+      <h3>Brightening Rice Cleanser</h3>
+      <p class="desc">Gently exfoliates and brightens dull skin.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/skincare (10).jpeg" alt="Oil Control Face Wash"></div>
+      <h3>Oil Control Face Wash</h3>
+      <p class="desc">Balances oily skin and reduces shine.</p>
+      <span class="price">$21</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 7 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/shop (3).jpeg" alt="Collagen Cream Cleanser"></div>
+      <h3>Collagen Cream Cleanser</h3>
+      <p class="desc">Anti-aging cleanser for smoother skin.</p>
+      <span class="price">$28</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 8 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (4).jpeg" alt="Tea Tree Acne Cleanser"></div>
+      <h3>Tea Tree Acne Cleanser</h3>
+      <p class="desc">Controls breakouts & soothes irritation.</p>
+      <span class="price">$23</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 9 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (5).jpeg" alt="Rosewater Toner"></div>
+      <h3>Rosewater Toner</h3>
+      <p class="desc">Balances skin and refreshes instantly.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 10 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (2).jpeg" alt="Green Tea Toner"></div>
+      <h3>Green Tea Toner</h3>
+      <p class="desc">Reduces redness and protects against pollution.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+     <!-- 11 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (1).jpeg" alt="Witch Hazel Pore Toner"></div>
+      <h3>Witch Hazel Pore Toner</h3>
+      <p class="desc">Tightens pores and controls excess oil.</p>
+      <span class="price">$19</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 12 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (9).jpeg" alt="Hydrating Essence Toner"></div>
+      <h3>Hydrating Essence Toner</h3>
+      <p class="desc">Boosts hydration before serum application.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+    
+
+    <!-- 13 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/f.jpeg" alt="AHA Exfoliating Toner"></div>
+      <h3>AHA Exfoliating Toner</h3>
+      <p class="desc">Gently exfoliates for smoother skin texture.</p>
+      <span class="price">$25</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 14 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (3).jpeg" alt="Niacinamide Balancing Toner"></div>
+      <h3>Niacinamide Balancing Toner</h3>
+      <p class="desc">Minimizes pores and evens skin tone.</p>
+      <span class="price">$24</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 15 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/d.jpeg" alt="Hyaluronic Acid Serum"></div>
+      <h3>Hyaluronic Acid Serum</h3>
+      <p class="desc">Locks in moisture for plump, healthy skin.</p>
+      <span class="price">$25</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 16 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/b.jpeg" alt="Vitamin C Brightening Serum"></div>
+      <h3>Vitamin C Brightening Serum</h3>
+      <p class="desc">Fades dark spots and brightens dull skin.</p>
+      <span class="price">$30</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 17 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/serum (4).jpeg" alt="Niacinamide + Zinc Serum"></div>
+      <h3>Niacinamide + Zinc Serum</h3>
+      <p class="desc">Balances oil and reduces blemishes.</p>
+      <span class="price">$28</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+     <!-- 18  -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (8).jpeg" alt="Retinol Night Serum"></div>
+      <h3>Retinol Night Serum</h3>
+      <p class="desc">Anti-aging formula to smooth fine lines.</p>
+      <span class="price">$35</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 19 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (7).jpeg" alt="Peptide Firming Serum"></div>
+      <h3>Peptide Firming Serum</h3>
+      <p class="desc">Boosts elasticity and reduces sagging.</p>
+      <span class="price">$33</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 20 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/batch (6).jpeg" alt="Salicylic Acid Serum"></div>
+      <h3>Salicylic Acid Serum</h3>
+      <p class="desc">Clears pores & reduces acne breakouts.</p>
+      <span class="price">$27</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 21 -->
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/imgs (1).jpeg" alt="Collagen Boost Serum"></div>
+      <h3>Collagen Boost Serum</h3>
+      <p class="desc">Promotes firmer, youthful-looking skin.</p>
+      <span class="price">$34</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+
+    <!-- 22 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/prod (2).jpeg" alt="Tranexamic Acid Serum"></div>
+      <h3>Tranexamic Acid Serum</h3>
+      <p class="desc">Reduces pigmentation & brightens skin.</p>
+      <span class="price">$29</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 23 -->
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/serum (2).jpeg" alt="Propolis Glow Serum"></div>
+      <h3>Propolis Glow Serum</h3>
+      <p class="desc">Nourishes skin for radiant glow.</p>
+      <span class="price">$26</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+     </div>
+
+    <!-- 24 -->
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/serum (6).jpeg" alt="Lactic Acid Resurfacing Serum"></div>
+      <h3>Lactic Acid Resurfacing Serum</h3>
+      <p class="desc">Gently exfoliates for smoother texture.</p>
+      <span class="price">$31</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+
+    <!-- 25 -->
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/h.jpeg" alt="Soothing Aloe Moisturizer"></div>
+      <h3>Soothing Aloe Moisturizer</h3>
+      <p class="desc">Lightweight gel moisturizer for daily hydration.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/skincare (9).jpeg" alt="Ceramide Repair Cream"></div>
+      <h3>Ceramide Repair Cream</h3>
+      <p class="desc">Strengthens skin barrier, great for dry skin.</p>
+      <span class="price">$35</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+
+ <div class="product-card">
+      <div class="img-wrap"><img src="./images/lip.jpeg" alt="Plumping Lip Serum"></div>
+      <h3>Plumping Lip Serum</h3>
+      <p class="desc">Hydrates and visibly smooths fine lip lines.</p>
+      <span class="price">$20</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div> 
+
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/e.jpeg" alt="Rich Barrier Balm"></div>
+      <h3>Rich Barrier Balm</h3>
+      <p class="desc">Ultra-rich cream to restore dry, cracked skin.</p>
+      <span class="price">$36</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+     
+    </div>  
+     <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (4).jpeg" alt=""></div>
+      <h3>Ocean Veil </h3>
+      <p class="desc">Dark and mysterious — a bold mix of sandalwood, patchouli, and musk for those who command attention.</p>
+      <span class="price">$15</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (5).jpeg" alt=""></div>
+      <h3>Aurora Mist</h3>
+      <p class="desc">Soft, airy, and luminous. A gentle fusion of lavender and pear blossom for everyday elegance.</p>
+      <span class="price">$22</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card">
+      <div class="img-wrap"><img src="./images/spec (10).jpeg" alt="Aloe Vera Gel Cleanser"></div>
+      <h3>Fresh Surge</h3>
+      <p class="desc">Stay cool and confident all day with a zesty blend of mint and citrus that fights odor instantly.</p>
+      <span class="price">$18</span>
+      <button class="btn add-to-cart">Add to Cart</button>
+    </div>
+    
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+</div>
+
+
+
+    <section class="footer fade-in">
+  <div class="footer-one"> 
+    <p>Discover the benefit of natural skincare <br> and make it a part of your daily routine</p>
+   <a href="./shop.html">
+    <button>TRY OUR PRODUCTS</button></a>
+  </div>
+
+  <div class="info">
+    <div class="product">
+      <ul>
+        <li><strong>Products</strong></li>
+        <li>Highlights</li>
+        <li>All Ingredients</li>
+        <li>Offer</li>
+      </ul>
+    </div>
+
+    <div class="about">
+      <ul>
+        <li><strong>About</strong></li>
+        <li>Ingredients</li>
+        <li>Teams/Lab</li>
+      </ul>
+    </div>
+
+    <div class="blog">
+      <ul>
+        <li><strong>Blogs</strong></li>
+        <li>Articles</li>
+        <li>Tips</li>
+        <li>Journal</li>
+      </ul>
+    </div>
+
+    <div class="contact">
+      <ul>
+        <li><strong>Contact</strong></li>
+       <li><a href="https://www.instagram.com" target="_blank" style="text-decoration: none; color: black"><span><img src="./images/icon-instagram.svg" style="margin-right: 8px; vertical-align: middle";></span>Instagram</a></li>
+      <li><a href="https://www.facebook.com" target="_blank" style="text-decoration: none; color: black"><span><img src="./images/icon-facebook.svg" style="margin-right: 8px; vertical-align: middle";></span>Facebook</a></li>
+      <li><a href="https://www.twitter.com" target="_blank" style="text-decoration: none; color: black;margin-right:1.4rem;"><span><img src="./images/icon-twitter.svg"style="margin-right: 8px; vertical-align: middle";></span>Twitter</a></li>
+      </ul>
+    </div>
+  </div>
+  
+</section>
+ <div class="popup">
+    <div class="popup-content">
+      <!-- <span class="close-btn" id="closeBtn">&times;</span> -->
+      <h2>Glow Begins Within </h2>
+<p>Join our inner circle and get exclusive skincare tips, product launches, <br>and self-care secrets  made to help your skin truly bloom.</p>
+<input type="email" placeholder="Your email for timeless radiance" required>
+<!-- <button>Join the Circle</button> -->
+
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+
+  
+<div id="contact-overlay" class="contact-overlay">
+    
+    <div class="contact-card">
+        
+        <button id="close-contact-btn" class="close-btn">&times;</button>
+
+        <div class="row">
+            
+            <div class="col-md-7 col-sm-6 contact-form-section">
+                <h3 class="mb-4">Share Your Ideas & Feedback</h3>
+                <form id="contact-form">
+                    <div class="mb-3">
+                        <label for="contact-name" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="contact-name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="contact-email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="contact-email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="contact-message" class="form-label">Your Message/Idea</label>
+                        <textarea class="form-control" id="contact-message" rows="4" required placeholder="Tell us what you think or how we can improve..."></textarea>
+                    </div>
+                    <button type="submit" class="btn submit-btn w-100">Send Message</button>
+                </form>
+            </div>
+
+            <div class="col-md-5 col-sm-6 contact-info-section">
+                <h3 class="mb-4">Connect With Us</h3>
+                
+                <p class="company-name">
+                    Essentielle Team
+                    <br><small>We aim for excellence in natural skincare.</small>
+                </p>
+
+                <hr class="my-3">
+                
+                <div class="social-links">
+                    <h5>Our Platforms</h5>
+                    <ul class="list-unstyled">
+                        <li>
+                            <a href="mailto:support@essentielle.com">
+                                <span><img src="./images/icons8-email-24 (1).png" alt="Email" class="social-icon"></span> support@essentielle.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com" target="_blank">
+                                <span><img src="./images/icon-instagram.svg" alt="Instagram" class="social-icon"></span> Instagram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.facebook.com" target="_blank">
+                                <span><img src="./images/icon-facebook.svg" alt="Facebook" class="social-icon"></span> Facebook
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.twitter.com/yourhandle" target="_blank">
+                                <span><img src="./images/icon-twitter.svg" alt="Twitter" class="social-icon"></span> Twitter / X
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <hr class="my-3">
+
+                <div class="address-info">
+                    <p class="mb-1">Lagos, Nigeria</p>
+                    <p class="small text-muted">Available M-F, 9am - 5pm WAT</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<script src="./js/bootstrap.min.js"></script>
+
+<script>
+    
+    const togglerIcon = document.getElementById('togglerIcon');
+    const navbarCollapse = document.getElementById('navbarNav');
+
+  
+    const closeIconSVG = `
+      <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 16 16" fill="currentColor" class="bi bi-x">
+        <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+      </svg>`;
+    
+    
+    navbarCollapse.addEventListener('show.bs.collapse', function () {
+      
+      togglerIcon.classList.remove('navbar-toggler-icon'); 
+      togglerIcon.innerHTML = closeIconSVG; 
+    });
+
+    
+    navbarCollapse.addEventListener('hide.bs.collapse', function () {
+      
+      togglerIcon.classList.add('navbar-toggler-icon'); 
+      togglerIcon.innerHTML = ''; 
+    });
+
+     document.addEventListener('DOMContentLoaded', () => {
+        const openBtn = document.getElementById('open-contact-btn');
+        const closeBtn = document.getElementById('close-contact-btn');
+        const overlay = document.getElementById('contact-overlay');
+        const body = document.body;
+
+        if (openBtn && closeBtn && overlay) {
+            
+            const openModal = (e) => {
+                e.preventDefault(); 
+                overlay.style.display = 'flex';
+                overlay.classList.add('active');
+                body.style.overflow = 'hidden'; 
+            };
+
+          
+            const closeModal = () => {
+                overlay.classList.remove('active');
+            
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 300); 
+                
+                body.style.overflow = 'auto'; 
+            };
+
+            
+            openBtn.addEventListener('click', openModal);
+            closeBtn.addEventListener('click', closeModal);
+
+        
+            overlay.addEventListener('click', (e) => {
+                if (e.target === overlay) {
+                    closeModal();
+                }
+            });
+
+            
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    alert("Thank you for your message! We'll be in touch soon.");
+                    contactForm.reset();
+                    closeModal();
+                });
+            }
+        }
+    });
+  </script>
+
+</body>
+</html>

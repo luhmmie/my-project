@@ -1,0 +1,663 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: ghostwhite;
+    overflow-x: hidden;
+    font-size: large;
+}
+
+.navbar {
+  padding: 1rem;
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: black !important;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1rem;
+  margin-left: 1rem;
+  color: black !important;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: teal !important;
+}
+
+
+.about-us {
+  background: url(./images/modelsa\ \(1\).jpeg) no-repeat center center/cover;
+  width: 100%;
+  height: 80vh;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0; 
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; 
+  align-items: flex-start;   
+  padding: 40px;
+}
+
+.overlay h3 {
+  color: #fff;
+  font-size: 30px;
+  margin-bottom: 15px;
+  font-size: 40px;
+  
+}
+
+
+.cta-btn {
+  background: rgba(221, 160, 221, 0.85);
+  border: none;
+  padding: 12px 25px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: rgba(221, 160, 221, 1);
+}
+.about-section h2{
+  text-align: center;
+  justify-content: center;
+}
+
+
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+  line-height: 1.7;
+}
+.container h2 {
+    font-size: 30px;
+}
+.container p{
+    font-size: 30px;
+}
+
+.intentional-section {
+  background: #fff;
+  padding: 60px 20px;
+}
+
+.intentional-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  gap: 40px;
+  flex-wrap: wrap; 
+}
+
+.intentional-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.intentional-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.intentional-text p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.intentional-text ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.intentional-text ul li {
+  background: #f9f9f9;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #444;
+}
+
+.intentional-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.intentional-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+
+
+.ingredients-section {
+  padding: 60px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.ingredients-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.ingredients-intro {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.ingredients-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.ingredient-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 250px;
+  flex: 1 1 220px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.ingredient-card:hover {
+  transform: translateY(-8px);
+}
+
+.ingredient-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.ingredient-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.ingredient-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #e8f5f0; 
+  padding: 3rem 6rem;
+  flex-wrap: wrap;
+}
+
+.footer-one {
+  flex: 1;
+  min-width: 250px;
+  padding-right: 3rem;
+}
+
+.footer-one p {
+  color: #333;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.footer-one button {
+  color: black;
+  background: rgba(221, 160, 221, 0.664);
+  border: none;
+  padding: 0.8rem 1.2rem;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+.footer-one button:hover {
+  background: palevioletred;
+}
+
+
+.info {
+  display: flex;
+  flex: 3;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info ul li {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.info ul li strong {
+  font-size: 16px;
+  color: #111;
+}
+
+.info ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+.info ul li a:hover {
+  color: palevioletred;
+}
+
+.popup{
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  background: #e8f5f0;
+}
+.popup-content{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.popup-content h2{
+  color: black;
+  font-weight: bold;
+}
+.popup-content p{
+  color: black;
+}
+.popup-content button{
+  padding: 0.5rem;
+  width: 100px;
+  border-radius: 8px;
+  border: rgba(221, 160, 221, 0.664);
+  background: black;
+  color: white;
+}
+.popup-content button:hover{
+  background: rgba(221, 160, 221, 0.664);
+}
+.popup-content input{
+  padding: 0.5rem;
+  width: 300px;
+  border-radius:8px;
+border: none;
+/* background: plum; */
+outline: rgba(221, 160, 221, 0.664);
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+.fade-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-right {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+.fade-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.review {
+  background: rgba(255, 248, 220, 0.3);
+  padding: 3rem 2rem;
+  text-align: center;
+  border-radius: 2rem;
+  margin: 3rem 0;
+}
+
+.review h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.review-container {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+.review-card {
+  background: #fff;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.review-card .profile {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%; 
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.review-card p {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.stars {
+  margin-bottom: 1rem;
+}
+
+.stars img {
+  width: 18px;
+  height: 18px;
+  margin-right: 2px;
+}
+
+.review-card h4 {
+  color: #222;
+  font-weight: bold;
+}
+
+.contact-info-section {
+    background: #f8f9fa; 
+    padding: 1.5rem;
+    border-radius: 8px;
+    height: 100%;
+}
+.contact-info-section h3 {
+    color: #5d9d8b; 
+}
+
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+.social-links a {
+    text-decoration: none;
+    color: #495057;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+.submit-btn {
+    background-color: #5d9d8b; 
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    font-weight: bold;
+}
+.submit-btn:hover {
+    background-color: #4a7d6d;
+}
+
+.contact-overlay{
+  display: none;
+}
+@media (max-width: 767px) {
+    .contact-card {
+        padding: 1rem;
+    }
+    .contact-form-section {
+        padding-bottom: 2rem;
+    }
+    .footer > div {
+        min-width: 100%;
+    }
+    .review{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 1rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .about-us {
+        height: 80vh;
+        min-height: 400px;
+    }
+
+    .overlay {
+        padding: 20px;
+    }
+
+    .overlay h3 {
+        font-size: 1.5rem;
+    }
+
+    .cta-btn {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .container {
+        padding: 30px 15px;
+    }
+
+    .container h2 {
+        font-size: 1.5rem;
+    }
+
+    .container p {
+        font-size: 0.95rem;
+    }
+
+    .intentional-section {
+        padding: 40px 15px;
+    }
+
+    .intentional-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .intentional-text {
+        min-width: 100%;
+    }
+
+    .intentional-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .intentional-text p,
+    .intentional-text ul li {
+        font-size: 14px;
+    }
+
+    .intentional-image {
+        min-width: 100%;
+    }
+
+    .values-section ul li {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .ingredients-section {
+        padding: 40px 15px;
+    }
+
+    .ingredients-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .ingredients-intro {
+        font-size: 14px;
+    }
+
+    .ingredient-card {
+        max-width: 100%;
+        flex: 1, 1;
+    }
+    
+
+    .footer {
+      display: flex;
+        flex-direction: column;
+       align-items: center;
+       justify-content: center;
+        text-align: center;
+    }
+
+    .footer-one {
+        min-width: 100%;
+    }
+
+    .info {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .popup {
+        padding: 2rem 1rem;
+    }
+
+    .popup-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .popup-content p {
+        font-size: 14px;
+    }
+
+    .popup-content p br {
+        display: none;
+    }
+
+    .popup-content input {
+        width: 100%;
+        max-width: 100%;
+    }
+    .footer > div {
+        min-width: 100%;
+    }
+    .about-us{
+      height: 60vh;
+    }
+     .review{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+    .overlay h3 {
+        font-size: 1.5rem;
+    }
+
+    .cta-btn {
+        font-size: 12px;
+        padding: 8px 16px;
+    }
+
+    .container h2 {
+        font-size: 1.3rem;
+    }
+
+    .container p {
+        font-size: 0.9rem;
+    }
+
+    .intentional-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .intentional-text p,
+    .intentional-text ul li {
+        font-size: 13px;
+    }
+
+    .ingredients-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .ingredient-card img {
+        height: 150px;
+    }
+
+    .popup-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .footer {
+        padding: 1.5rem 1rem;
+    }
+    .footer > div {
+        min-width: 100%;
+    }
+     .review{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Page | Essentielle</title>
+
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./checkout.css">
+  
+  </head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="./index.html"><i>Essentielle</i></a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav" aria-controls="navbarNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span id="togglerIcon" class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          <li class="nav-item">
+              <a class="nav-link" href="./cart.html">
+                  <img src="./images/cart.png" alt="Shopping Cart Icon" width="24"> 
+                  <span class="cart-count badge bg-danger ms-1">0</span>
+              </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container checkout-container pt-5 mt-5">
+    <div class="row">
+        <div class="col-12 mb-4">
+            <div class="back-btn">
+                <a href="./cart.html" class="btn btn-link p-0 text-decoration-none">
+                    <img src="./images/icons8-arrow-back-50.png" alt="Back to Cart" width="20" height="20" class="me-1">
+                    Return to Cart
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-lg-7 checkout-left mb-4">
+            <h2 class="mb-4">Delivery Address</h2>
+            <form id="checkout-form">
+                
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="fname" class="form-label">First name</label>
+                        <input type="text" id="fname" name="fname" class="form-control" placeholder="Enter first name" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="lname" class="form-label">Last name</label>
+                        <input type="text" id="lname" name="lname" class="form-control" placeholder="Enter last name" required>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="address" class="form-label">Address</label>
+                    <input type="text" id="address" name="address" class="form-control" placeholder="Enter delivery address" required>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label for="state" class="form-label">State</label>
+                        <select id="state" name="state" class="form-select" required>
+                            <option value="">Select State</option>
+                            <option value="Lagos">Lagos</option>
+                            <option value="Abuja">Abuja</option>
+                            <option value="Ibadan">Ibadan</option>
+                            <option value="Port Harcourt">Port Harcourt</option>
+                            <option value="Kano">Kano</option>
+                            <option value="Enugu">Enugu</option>
+                            <option value="Benin City">Benin City</option>
+                            <option value="Abeokuta">Abeokuta</option>
+                            <option value="Jos">Jos</option>
+                            <option value="Calabar">Calabar</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="city" class="form-label">City</label>
+                        <select id="city" name="city" class="form-select" required>
+                            <option value="">Select City</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="+234 Enter your phone number" required>
+                </div>
+
+                <h3 class="mt-4 mb-2">Delivery Method</h3>
+                <select id="delivery" name="delivery" class="form-select mb-3" required>
+                    <option value="">Select Delivery Method</option>
+                    <option value="pickup">Pickup — $0</option>
+                    <option value="home">Home Delivery — $3</option>
+                </select>
+
+                <h3 class="mt-4 mb-2">Payment Method</h3>
+                <select id="payment" name="payment" class="form-select mb-3" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="pod">Pay on Delivery</option>
+                    <option value="card">Card Payment</option>
+                </select>
+
+                <div id="card-section" style="display: none;" class="p-3 border rounded mb-3">
+                    <div class="card-info">
+                        <div class="mb-3">
+                            <label for="cardname" class="form-label">Name on Card</label>
+                            <input type="text" id="cardname" class="form-control" placeholder="John Doe">
+                        </div>
+                        <div class="mb-3">
+                            <label for="cardnum" class="form-label">Card Number</label>
+                            <input type="text" id="cardnum" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19">
+                        </div>
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <label for="exp" class="form-label">Expiration Date</label>
+                                <input type="text" id="exp" class="form-control" placeholder="MM / YY" maxlength="5">
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label for="cvv" class="form-label">CVV</label>
+                                <input type="text" id="cvv" class="form-control" placeholder="123" maxlength="3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn btn btn-dark w-100 mt-3">Continue</button>
+            </form>
+        </div>
+
+        <div class="col-lg-5 checkout-right p-4 bg-light rounded h-100">
+            <h2 class="mb-3">Order Summary</h2>
+            <div id="order-summary" class="mb-4"></div>
+
+            <div class="summary">
+                <div class="d-flex justify-content-between">
+                    <p>Subtotal:</p> 
+                    <p id="subtotal" class="fw-bold">$0</p>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <p>Delivery:</p> 
+                    <p id="delivery-cost" class="fw-bold">$0</p>
+                </div>
+                
+                <hr>
+                <div class="d-flex justify-content-between fs-5">
+                    <p><strong>Total:</strong></p> 
+                    <p><span id="total">$0</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+
+
+  <script src="./js/bootstrap.min.js"></script>
+
+  <script src="./js/bootstrap.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    
+   
+    const citiesByState = {
+        "Lagos": ["Ikeja", "Lekki", "Surulere", "Yaba", "Ajah"],
+        "Abuja": ["Garki", "Wuse", "Maitama", "Asokoro", "Gwarinpa"],
+        "Ibadan": ["Bodija", "Mokola", "Dugbe", "Challenge", "Ring Road"],
+        "Port Harcourt": ["D-Line", "GRA Phase 2", "Mile 3", "Trans Amadi", "Rumuokoro"],
+        "Kano": ["Tarauni", "Nassarawa", "Fagge", "Kumbotso", "Gwale"],
+        "Enugu": ["New Haven", "Independence Layout", "Achara Layout", "Coal Camp", "Trans-Ekulu"],
+        "Benin City": ["Ugbowo", "Sapele Road", "Ikpoba Hill", "Ekenwan", "Oredo"],
+        "Abeokuta": ["Ibara", "Asero", "Kuto", "Lafenwa", "Oke-Ilewo"],
+        "Jos": ["Rayfield", "Bukuru", "Tudun Wada", "Angwan Rogo", "Zaramaganda"],
+        "Calabar": ["Ikot Ansa", "Marian", "Eight Miles", "State Housing", "Big Qua"]
+    };
+
+    
+    const stateSelect = document.getElementById('state');
+    const citySelect = document.getElementById('city');
+    const paymentSelect = document.getElementById('payment');
+    const cardSection = document.getElementById('card-section');
+    const deliverySelect = document.getElementById('delivery');
+    const deliveryCost = document.getElementById('delivery-cost');
+    const totalDisplay = document.getElementById('total');
+    const form = document.getElementById('checkout-form');
+    const orderSummary = document.getElementById('order-summary');
+    const subtotalDisplay = document.getElementById('subtotal');
+    
+  
+    const togglerIcon = document.getElementById('togglerIcon');
+    const navbarCollapse = document.getElementById('navbarNav');
+
+    
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let subtotal = 0;
+
+    
+    const closeIconSVG = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 16 16" fill="currentColor" class="bi bi-x">
+            <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+        </svg>`;
+    
+    if (navbarCollapse && togglerIcon) {
+        navbarCollapse.addEventListener('show.bs.collapse', function () {
+            togglerIcon.classList.remove('navbar-toggler-icon'); 
+            togglerIcon.innerHTML = closeIconSVG; 
+        });
+        navbarCollapse.addEventListener('hide.bs.collapse', function () {
+            togglerIcon.classList.add('navbar-toggler-icon'); 
+            togglerIcon.innerHTML = ''; 
+        });
+    }
+
+   
+    function populateCities() {
+        const selectedState = stateSelect.value;
+        const cities = citiesByState[selectedState] || [];
+        citySelect.innerHTML = '<option value="">Select City</option>';
+        cities.forEach(city => {
+            const option = document.createElement('option');
+            option.value = city;
+            option.textContent = city;
+            citySelect.appendChild(option);
+        });
+    }
+
+    stateSelect.addEventListener('change', populateCities);
+
+   
+    paymentSelect.addEventListener('change', () => {
+        cardSection.style.display = paymentSelect.value === 'card' ? 'block' : 'none';
+    });
+
+    
+    deliverySelect.addEventListener('change', () => {
+        const cost = deliverySelect.value === 'home' ? 3 : 0;
+        deliveryCost.textContent = `$${cost.toFixed(2)}`;
+        totalDisplay.textContent = `$${(subtotal + cost).toFixed(2)}`;
+    });
+
+    
+    function loadOrderSummary() {
+        if (cart.length === 0) {
+            orderSummary.innerHTML = "<p class='alert alert-warning'>Your cart is empty. Please add items before checking out.</p>";
+           
+            form.querySelector('.pay-btn').disabled = true;
+            return;
+        }
+
+        orderSummary.innerHTML = '';
+        subtotal = 0;
+
+        cart.forEach(item => {
+            const itemTotal = item.price * item.quantity;
+            subtotal += itemTotal;
+            
+            const div = document.createElement("div");
+            div.classList.add("summary-item", "d-flex", "align-items-center", "mb-3", "pb-3", "border-bottom");
+
+            div.innerHTML = `
+                <img src="${item.image}" alt="${item.name}" class="img-fluid rounded me-3" style="width:60px;height:60px;object-fit:cover;">
+                <div class="flex-grow-1">
+                    <p class="mb-0 fw-bold text-truncate">${item.name}</p>
+                    <p class="mb-0 text-muted small">$${item.price.toFixed(2)} × ${item.quantity}</p>
+                </div>
+                <div class="text-end">
+                    <p class="mb-0 fw-bold">$${itemTotal.toFixed(2)}</p>
+                </div>
+            `;
+            orderSummary.appendChild(div);
+        });
+
+        subtotalDisplay.textContent = `$${subtotal.toFixed(2)}`;
+      
+        totalDisplay.textContent = `$${subtotal.toFixed(2)}`;
+    }
+
+    loadOrderSummary();
+
+
+    
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+
+        
+        const requiredFields = ['fname', 'lname', 'address', 'state', 'city', 'phone', 'delivery', 'payment'];
+        for (let field of requiredFields) {
+            const input = document.getElementById(field);
+            if (!input.value.trim()) {
+                alert(`Please fill in your ${field.replace(/^\w/, c => c.toUpperCase())}.`);
+                input.focus();
+                return;
+            }
+        }
+
+       
+        if (paymentSelect.value === 'card') {
+            const cardname = document.getElementById('cardname').value.trim();
+            const cardnum = document.getElementById('cardnum').value.replace(/\s/g, ''); 
+            const exp = document.getElementById('exp').value.trim();
+            const cvv = document.getElementById('cvv').value.trim();
+
+            const cardNumPattern = /^\d{16}$/; 
+            const expPattern = /^(0[1-9]|1[0-2])\/\d{2}$/; 
+            const cvvPattern = /^\d{3}$/; 
+
+            if (!cardname) return alert("Please enter the name on your card.");
+            if (!cardNumPattern.test(cardnum)) return alert("Card number must be 16 digits.");
+            if (!expPattern.test(exp)) return alert("Expiration date must be in MM/YY format.");
+            if (!cvvPattern.test(cvv)) return alert("CVV must be 3 digits.");
+        }
+
+      
+        const finalTotal = totalDisplay.textContent;
+        orderSummary.innerHTML = `
+            <div class="alert alert-success text-center" role="alert">
+                <strong>Order Placed Successfully!</strong>
+                <p class="mb-0 mt-2">Your total of ${finalTotal} will be charged.</p>
+                <a href="./shop.html" class="alert-link">Continue Shopping</a>
+            </div>
+        `;
+
+      
+        localStorage.removeItem("cart");
+        form.reset();
+        cardSection.style.display = "none";
+        subtotalDisplay.textContent = "$0";
+        deliveryCost.textContent = "$0";
+        totalDisplay.textContent = "$0";
+        form.querySelector('.pay-btn').disabled = true;
+
+    });
+});
+</script>
+
+</body>
+</html>
